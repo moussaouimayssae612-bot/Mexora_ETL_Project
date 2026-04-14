@@ -1,0 +1,5 @@
+id_commande,id_client,id_produit,date_commande,quantite,prix_unitaire,statut,ville_livraison,mode_paiement,id_livreur,date_livraison
+C001,CL001,P001,15/11/2024,2,12999.00,livré,tanger,carte,L001,2024-11-17
+C002,CL002,P002,2024-11-15,-1,50.00,DONE,TNG,especes,,2024-11-16
+C001,CL001,P001,Nov 15 2024,2,12999.00,livré,TANGER,carte,L001,2024-11-17
+C003,CL003,P003,2024-11-16,1,0.00,OK,Tnja,carte,L002,2024-11-18

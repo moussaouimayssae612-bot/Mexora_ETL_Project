@@ -1,0 +1,5 @@
+id_client,nom,prenom,email,date_naissance,sexe,ville,telephone,date_inscription,canal_acquisition
+CL001,Benani,Amine,amine.b@email.com,1990-05-15,Homme,tanger,0661223344,2024-01-10,Facebook
+CL002,Alami,Sara,sara.alami@gmail.com,1850-10-20,f,CASABLANCA,0661556677,2024-02-15,Instagram
+CL004,Benani,Amine,amine.b@email.com,1990-05-15,1,TNG,0661223344,2024-03-01,Google
+CL003,Yousfi,Layla,layla.y@outlook,2015-12-12,Femme,Tnja,,2024-01-20,Direct

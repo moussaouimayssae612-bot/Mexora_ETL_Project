@@ -1,0 +1,28 @@
+{
+  "produits": [
+    {
+      "id_produit": "P001",
+      "nom": "iPhone 16 Pro 256Go",
+      "categorie": "Electronique",
+      "sous_categorie": "Smartphones",
+      "marque": "Apple",
+      "fournisseur": "Apple MENA",
+      "prix_catalogue": 12999.00,
+      "origine_pays": "USA",
+      "date_creation": "2024-09-20",
+      "actif": true
+    },
+    {
+      "id_produit": "P002",
+      "nom": "Casque Audio",
+      "categorie": "electronique",
+      "sous_categorie": "Accessoires",
+      "marque": "Sony",
+      "fournisseur": "Sony Maroc",
+      "prix_catalogue": null,
+      "origine_pays": "Japon",
+      "date_creation": "2023-01-10",
+      "actif": false
+    }
+  ]
+}
